@@ -9,7 +9,7 @@
 </h1>
 
 <h1 align="center">I'm Chamika Uduwaka</h1>
-<h3 align="center">Computer Engineering Student At Faculty Of Engineering University Of Peradeniya</h3>
+<h3 align="center">Computer Engineering Undergraduate At Faculty Of Engineering University Of Peradeniya</h3>
 
 <p><img align="right" height="250" width="300" src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif" alt="SubhadeepZilong" /></p>
 
